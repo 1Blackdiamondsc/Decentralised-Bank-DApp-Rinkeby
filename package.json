@@ -13,7 +13,7 @@
   "author": "Rajesh",
   "license": "ISC",
   "dependencies": {
-    "lite-server": "^2.4.0",
+    "lite-server": "^3.0.0",
     "truffle-hdwallet-provider": "^1.0.4",
     "web3": "^1.0.0-beta.46"
   }
